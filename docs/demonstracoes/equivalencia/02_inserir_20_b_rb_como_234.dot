@@ -1,0 +1,7 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="Rubro-negra agrupada (preto + vermelhos) após 20";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=record, style=filled, fillcolor="#eeeeee", height=0.4];
+  g0 [label="<f0> |10|<f1> |20|<f2>"];
+}

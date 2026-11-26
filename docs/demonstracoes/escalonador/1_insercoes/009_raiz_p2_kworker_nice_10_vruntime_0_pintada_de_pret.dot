@@ -1,0 +1,23 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="9. raiz P2(kworker, nice=-10, vruntime=0) pintada de PRETO";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=circle, style=filled, fontcolor=white, width=0.6];
+  n0 [label="P2 vr=0", fillcolor="#222222", shape=box, style="filled,rounded"];
+  n1 [label="P1 vr=0", fillcolor="#222222", shape=box, style="filled,rounded"];
+  inv2 [label="", style=invis, width=0.1];
+  n1 -> inv2 [style=invis];
+  inv3 [label="", style=invis, width=0.1];
+  n1 -> inv3 [style=invis];
+  n0 -> n1;
+  n4 [label="P3 vr=12", fillcolor="#222222", shape=box, style="filled,rounded"];
+  n5 [label="P4 vr=8", fillcolor="#d62728", shape=box, style="filled,rounded"];
+  inv6 [label="", style=invis, width=0.1];
+  n5 -> inv6 [style=invis];
+  inv7 [label="", style=invis, width=0.1];
+  n5 -> inv7 [style=invis];
+  n4 -> n5;
+  inv8 [label="", style=invis, width=0.1];
+  n4 -> inv8 [style=invis];
+  n0 -> n4;
+}

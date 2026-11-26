@@ -1,0 +1,13 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="Rubro-negra agrupada (preto + vermelhos) após 1";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=record, style=filled, fillcolor="#eeeeee", height=0.4];
+  g0 [label="<f0> |10|<f1> |20|<f2>"];
+  g1 [label="<f0> |1|<f1> |5|<f2>"];
+  g0:f0 -> g1;
+  g2 [label="<f0> |15|<f1>"];
+  g0:f1 -> g2;
+  g3 [label="<f0> |25|<f1> |30|<f2>"];
+  g0:f2 -> g3;
+}

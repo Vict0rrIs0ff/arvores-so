@@ -1,0 +1,31 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="11. inserido P6(code, nice=0, vruntime=30) (VERMELHO)";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=circle, style=filled, fontcolor=white, width=0.6];
+  n0 [label="P2 vr=0", fillcolor="#222222", shape=box, style="filled,rounded"];
+  n1 [label="P1 vr=0", fillcolor="#222222", shape=box, style="filled,rounded"];
+  inv2 [label="", style=invis, width=0.1];
+  n1 -> inv2 [style=invis];
+  inv3 [label="", style=invis, width=0.1];
+  n1 -> inv3 [style=invis];
+  n0 -> n1;
+  n4 [label="P3 vr=12", fillcolor="#222222", shape=box, style="filled,rounded"];
+  n5 [label="P4 vr=8", fillcolor="#d62728", shape=box, style="filled,rounded"];
+  inv6 [label="", style=invis, width=0.1];
+  n5 -> inv6 [style=invis];
+  inv7 [label="", style=invis, width=0.1];
+  n5 -> inv7 [style=invis];
+  n4 -> n5;
+  n8 [label="P5 vr=30", fillcolor="#d62728", shape=box, style="filled,rounded"];
+  inv9 [label="", style=invis, width=0.1];
+  n8 -> inv9 [style=invis];
+  n10 [label="P6 vr=30", fillcolor="#d62728", shape=box, style="filled,rounded"];
+  inv11 [label="", style=invis, width=0.1];
+  n10 -> inv11 [style=invis];
+  inv12 [label="", style=invis, width=0.1];
+  n10 -> inv12 [style=invis];
+  n8 -> n10;
+  n4 -> n8;
+  n0 -> n4;
+}

@@ -1,0 +1,37 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="3. inserir @60+4";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=record, style=filled, fillcolor="#dbe9f6", height=0.4];
+  b0 [label="<f0> |@1104+34|<f1>", fillcolor="#dbe9f6"];
+  b1 [label="<f0> |@720+20|<f1>", fillcolor="#dbe9f6"];
+  b2 [label="<f0> |@336+24|<f1> |@528+8|<f2>", fillcolor="#d5ecd4"];
+  b3 [label="<f0> |@60+4|<f1> |@96+96|<f2> |@208+48|<f3>", fillcolor="#f6d7b0"];
+  b2:f0 -> b3;
+  b4 [label="<f0> |@416+40|<f1>", fillcolor="#dbe9f6"];
+  b2:f1 -> b4;
+  b5 [label="<f0> |@624+36|<f1>", fillcolor="#dbe9f6"];
+  b2:f2 -> b5;
+  b1:f0 -> b2;
+  b6 [label="<f0> |@864+12|<f1>", fillcolor="#dbe9f6"];
+  b7 [label="<f0> |@784+28|<f1>", fillcolor="#dbe9f6"];
+  b6:f0 -> b7;
+  b8 [label="<f0> |@944+76|<f1>", fillcolor="#dbe9f6"];
+  b6:f1 -> b8;
+  b1:f1 -> b6;
+  b0:f0 -> b1;
+  b9 [label="<f0> |@1504+22|<f1>", fillcolor="#dbe9f6"];
+  b10 [label="<f0> |@1256+26|<f1>", fillcolor="#dbe9f6"];
+  b11 [label="<f0> |@1196+18|<f1>", fillcolor="#dbe9f6"];
+  b10:f0 -> b11;
+  b12 [label="<f0> |@1332+14|<f1>", fillcolor="#dbe9f6"];
+  b10:f1 -> b12;
+  b9:f0 -> b10;
+  b13 [label="<f0> |@1744+74|<f1>", fillcolor="#dbe9f6"];
+  b14 [label="<f0> |@1572+38|<f1> |@1664+10|<f2>", fillcolor="#d5ecd4"];
+  b13:f0 -> b14;
+  b15 [label="<f0> |@1908+33|<f1> |@1998+21|<f2> |@2064+2032|<f3>", fillcolor="#f6d7b0"];
+  b13:f1 -> b15;
+  b9:f1 -> b13;
+  b0:f1 -> b9;
+}

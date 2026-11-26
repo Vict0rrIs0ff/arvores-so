@@ -1,0 +1,7 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="Árvore 2-3-4 real após inserir 30";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=record, style=filled, fillcolor="#dbe9f6", height=0.4];
+  b0 [label="<f0> |10|<f1> |20|<f2> |30|<f3>", fillcolor="#f6d7b0"];
+}

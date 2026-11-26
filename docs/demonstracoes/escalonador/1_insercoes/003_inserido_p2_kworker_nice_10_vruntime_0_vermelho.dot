@@ -1,0 +1,15 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="3. inserido P2(kworker, nice=-10, vruntime=0) (VERMELHO)";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=circle, style=filled, fontcolor=white, width=0.6];
+  n0 [label="P1 vr=0", fillcolor="#222222", shape=box, style="filled,rounded"];
+  inv1 [label="", style=invis, width=0.1];
+  n0 -> inv1 [style=invis];
+  n2 [label="P2 vr=0", fillcolor="#d62728", shape=box, style="filled,rounded"];
+  inv3 [label="", style=invis, width=0.1];
+  n2 -> inv3 [style=invis];
+  inv4 [label="", style=invis, width=0.1];
+  n2 -> inv4 [style=invis];
+  n0 -> n2;
+}

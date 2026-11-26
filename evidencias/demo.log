@@ -1,0 +1,366 @@
+
+========================================================================
+  RUBRO-NEGRA no escalonador estilo CFS ? chave (vruntime, pid)
+========================================================================
+inserir P1(systemd, nice=-5, vruntime=0)
+   . inserido P1(systemd, nice=-5, vruntime=0) (VERMELHO)
+   . raiz P1(systemd, nice=-5, vruntime=0) pintada de PRETO
+inserir P2(kworker, nice=-10, vruntime=0)
+   . inserido P2(kworker, nice=-10, vruntime=0) (VERMELHO)
+inserir P3(bash, nice=0, vruntime=12)
+   . inserido P3(bash, nice=0, vruntime=12) (VERMELHO)
+   . caso 3 (tio preto, linha reta): recolorir e rotacionar o av? P1(systemd, nice=-5, vruntime=0) = n?-3 vira n?-4
+   . rota??o ? ESQUERDA em P1(systemd, nice=-5, vruntime=0)
+inserir P4(sshd, nice=0, vruntime=8)
+   . inserido P4(sshd, nice=0, vruntime=8) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P2(kworker, nice=-10, vruntime=0) = split de n?-4 na 2-3-4
+   . raiz P2(kworker, nice=-10, vruntime=0) pintada de PRETO
+inserir P5(chrome, nice=0, vruntime=30)
+   . inserido P5(chrome, nice=0, vruntime=30) (VERMELHO)
+inserir P6(code, nice=0, vruntime=30)
+   . inserido P6(code, nice=0, vruntime=30) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P3(bash, nice=0, vruntime=12) = split de n?-4 na 2-3-4
+inserir P7(java, nice=0, vruntime=4)
+   . inserido P7(java, nice=0, vruntime=4) (VERMELHO)
+inserir P8(python, nice=0, vruntime=22)
+   . inserido P8(python, nice=0, vruntime=22) (VERMELHO)
+inserir P9(nginx, nice=-2, vruntime=16)
+   . inserido P9(nginx, nice=-2, vruntime=16) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P5(chrome, nice=0, vruntime=30) = split de n?-4 na 2-3-4
+   . caso 3 (tio preto, linha reta): recolorir e rotacionar o av? P2(kworker, nice=-10, vruntime=0) = n?-3 vira n?-4
+   . rota??o ? ESQUERDA em P2(kworker, nice=-10, vruntime=0)
+inserir P10(postgres, nice=-2, vruntime=40)
+   . inserido P10(postgres, nice=-2, vruntime=40) (VERMELHO)
+inserir P11(cron, nice=5, vruntime=2)
+   . inserido P11(cron, nice=5, vruntime=2) (VERMELHO)
+   . caso 3 (tio preto, linha reta): recolorir e rotacionar o av? P4(sshd, nice=0, vruntime=8) = n?-3 vira n?-4
+   . rota??o ? DIREITA em P4(sshd, nice=0, vruntime=8)
+inserir P12(dbus, nice=0, vruntime=26)
+   . inserido P12(dbus, nice=0, vruntime=26) (VERMELHO)
+inserir P13(Xorg, nice=-5, vruntime=10)
+   . inserido P13(Xorg, nice=-5, vruntime=10) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P7(java, nice=0, vruntime=4) = split de n?-4 na 2-3-4
+   . caso 1 (tio vermelho): recolora??o em torno de P3(bash, nice=0, vruntime=12) = split de n?-4 na 2-3-4
+   . raiz P3(bash, nice=0, vruntime=12) pintada de PRETO
+inserir P14(pulseaudio, nice=0, vruntime=36)
+   . inserido P14(pulseaudio, nice=0, vruntime=36) (VERMELHO)
+   . caso 2 (tio preto, joelho): preparar com rota??o
+   . rota??o ? DIREITA em P10(postgres, nice=-2, vruntime=40)
+   . caso 3 (tio preto, linha reta): recolorir e rotacionar o av? P6(code, nice=0, vruntime=30) = n?-3 vira n?-4
+   . rota??o ? ESQUERDA em P6(code, nice=0, vruntime=30)
+inserir P15(firefox, nice=0, vruntime=6)
+   . inserido P15(firefox, nice=0, vruntime=6) (VERMELHO)
+inserir P16(docker, nice=0, vruntime=18)
+   . inserido P16(docker, nice=0, vruntime=18) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P8(python, nice=0, vruntime=22) = split de n?-4 na 2-3-4
+inserir P17(containerd, nice=0, vruntime=34)
+   . inserido P17(containerd, nice=0, vruntime=34) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P14(pulseaudio, nice=0, vruntime=36) = split de n?-4 na 2-3-4
+inserir P18(vim, nice=0, vruntime=14)
+   . inserido P18(vim, nice=0, vruntime=14) (VERMELHO)
+inserir P19(htop, nice=0, vruntime=28)
+   . inserido P19(htop, nice=0, vruntime=28) (VERMELHO)
+inserir P20(gcc, nice=5, vruntime=20)
+   . inserido P20(gcc, nice=5, vruntime=20) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P9(nginx, nice=-2, vruntime=16) = split de n?-4 na 2-3-4
+   . caso 1 (tio vermelho): recolora??o em torno de P5(chrome, nice=0, vruntime=30) = split de n?-4 na 2-3-4
+inserir P21(make, nice=5, vruntime=38)
+   . inserido P21(make, nice=5, vruntime=38) (VERMELHO)
+inserir P22(node, nice=0, vruntime=24)
+   . inserido P22(node, nice=0, vruntime=24) (VERMELHO)
+inserir P23(redis, nice=-2, vruntime=32)
+   . inserido P23(redis, nice=-2, vruntime=32) (VERMELHO)
+   . caso 2 (tio preto, joelho): preparar com rota??o
+   . rota??o ? DIREITA em P17(containerd, nice=0, vruntime=34)
+   . caso 3 (tio preto, linha reta): recolorir e rotacionar o av? P6(code, nice=0, vruntime=30) = n?-3 vira n?-4
+   . rota??o ? ESQUERDA em P6(code, nice=0, vruntime=30)
+inserir P24(spotify, nice=10, vruntime=44)
+   . inserido P24(spotify, nice=10, vruntime=44) (VERMELHO)
+inserir P25(slack, nice=3, vruntime=42)
+   . inserido P25(slack, nice=3, vruntime=42) (VERMELHO)
+   . caso 1 (tio vermelho): recolora??o em torno de P10(postgres, nice=-2, vruntime=40) = split de n?-4 na 2-3-4
+
+Fila de prontos com 25 processos, altura 6, altura preta 3:
+                  ????? [P] P24 vr=44
+                  ?     ????? (V) P25 vr=42
+            ????? (V) P10 vr=40
+            ?     ????? [P] P21 vr=38
+      ????? [P] P14 vr=36
+      ?     ?     ????? (V) P17 vr=34
+      ?     ????? [P] P23 vr=32
+      ?           ????? (V) P6 vr=30
+????? (V) P5 vr=30
+?     ?           ????? (V) P19 vr=28
+?     ?     ????? [P] P12 vr=26
+?     ?     ?     ????? (V) P22 vr=24
+?     ????? [P] P8 vr=22
+?           ?           ????? (V) P20 vr=20
+?           ?     ????? [P] P16 vr=18
+?           ????? (V) P9 vr=16
+?                 ????? [P] P18 vr=14
+[P] P3 vr=12
+?                 ????? (V) P13 vr=10
+?           ????? [P] P4 vr=8
+?           ?     ????? (V) P15 vr=6
+?     ????? (V) P7 vr=4
+?     ?     ????? [P] P11 vr=2
+????? [P] P2 vr=0
+      ????? [P] P1 vr=0
+
+busca de P15(firefox, nice=0, vruntime=6) na ?rvore: ENCONTRADO
+
+Simula??o (cada linha: remove o mais ? esquerda, executa, reinsere):
+  t=   0  P1   roda   4  vruntime     0 ->     1   pr?ximo: P2
+  t=   4  P2   roda  12  vruntime     0 ->     1   pr?ximo: P1
+  t=  16  P1   roda   4  vruntime     1 ->     2   pr?ximo: P2
+  t=  20  P2   roda  12  vruntime     1 ->     2   pr?ximo: P1
+  t=  32  P1   roda   4  vruntime     2 ->     3   pr?ximo: P2
+  t=  36  P2   roda  12  vruntime     2 ->     3   pr?ximo: P11
+  t=  48  P11  roda   4  vruntime     2 ->    14   pr?ximo: P1
+  t=  52  P1   roda   4  vruntime     3 ->     4   pr?ximo: P2
+  t=  56  P2   roda  12  vruntime     3 ->     4   pr?ximo: P1
+  t=  68  P1   roda   4  vruntime     4 ->     5   pr?ximo: P2
+  t=  72  P2   roda   5  vruntime     4 ->     5  [TERMINOU]   pr?ximo: P7
+  t=  77  P7   roda   4  vruntime     4 ->     8   pr?ximo: P1
+  t=  81  P1   roda   5  vruntime     5 ->     6   pr?ximo: P1
+  t=  86  P1   roda   5  vruntime     6 ->     7   pr?ximo: P15
+  t=  91  P15  roda   4  vruntime     6 ->    10   pr?ximo: P1
+  t=  95  P1   roda   5  vruntime     7 ->     8   pr?ximo: P1
+  t= 100  P1   roda   5  vruntime     8 ->     9  [TERMINOU]   pr?ximo: P4
+  t= 105  P4   roda   4  vruntime     8 ->    12   pr?ximo: P7
+  t= 109  P7   roda   4  vruntime     8 ->    12   pr?ximo: P13
+  t= 113  P13  roda   6  vruntime    10 ->    11   pr?ximo: P15
+  t= 119  P15  roda   4  vruntime    10 ->    14   pr?ximo: P13
+  t= 123  P13  roda   6  vruntime    11 ->    12   pr?ximo: P3
+  t= 129  P3   roda   4  vruntime    12 ->    16   pr?ximo: P4
+  t= 133  P4   roda   4  vruntime    12 ->    16   pr?ximo: P7
+  t= 137  P7   roda   4  vruntime    12 ->    16   pr?ximo: P13
+  t= 141  P13  roda   6  vruntime    12 ->    13   pr?ximo: P13
+  t= 147  P13  roda   6  vruntime    13 ->    14   pr?ximo: P11
+  t= 153  P11  roda   4  vruntime    14 ->    26   pr?ximo: P13
+  t= 157  P13  roda   6  vruntime    14 ->    15   pr?ximo: P15
+  t= 163  P15  roda   4  vruntime    14 ->    18   pr?ximo: P18
+
+kill P5(chrome, nice=0, vruntime=30)
+   . sucessor P6(code, nice=0, vruntime=30) ocupa o lugar de P5(chrome, nice=0, vruntime=30)
+   . removido P5(chrome, nice=0, vruntime=30)
+kill P12(dbus, nice=0, vruntime=26)
+   . sucessor P19(htop, nice=0, vruntime=28) ocupa o lugar de P12(dbus, nice=0, vruntime=26)
+   . removido P12(dbus, nice=0, vruntime=26)
+   . remo??o caso 3 (sobrinho interno vermelho): preparar com rota??o
+   . rota??o ? ESQUERDA em P22(node, nice=0, vruntime=24)
+   . remo??o caso 4 (sobrinho externo vermelho): rotacionar pai P19(htop, nice=0, vruntime=28) = empr?stimo na 2-3-4
+   . rota??o ? DIREITA em P19(htop, nice=0, vruntime=28)
+kill P20(gcc, nice=5, vruntime=20)
+   . removido P20(gcc, nice=5, vruntime=20)
+kill P9(nginx, nice=-2, vruntime=16)
+   . sucessor P15(firefox, nice=0, vruntime=18) ocupa o lugar de P9(nginx, nice=-2, vruntime=16)
+   . removido P9(nginx, nice=-2, vruntime=16)
+
+Fila final (19 processos):
+            ????? [P] P24 vr=44
+            ?     ????? (V) P25 vr=42
+      ????? (V) P10 vr=40
+      ?     ????? [P] P21 vr=38
+????? [P] P14 vr=36
+?     ?     ????? (V) P17 vr=34
+?     ????? [P] P23 vr=32
+[P] P6 vr=30
+?                 ????? [P] P19 vr=28
+?           ????? (V) P11 vr=26
+?           ?     ????? [P] P22 vr=24
+?     ????? [P] P8 vr=22
+?     ?     ????? [P] P16 vr=18
+????? (V) P15 vr=18
+      ?     ????? [P] P7 vr=16
+      ????? [P] P4 vr=16
+            ?     ????? [P] P3 vr=16
+            ????? (V) P13 vr=15
+                  ????? [P] P18 vr=14
+
+
+Arquivos gerados em /mnt/data/final_v2/demo/saida/escalonador (PNG gerados com Graphviz)
+
+========================================================================
+  2-3-4 no alocador de mem?ria ? best-fit + fus?o de blocos adjacentes
+========================================================================
+Alocando 44 blocos:
+  ok. livres: 1 bloco(s)
+Liberando os blocos de ?ndice par (cria buracos separados):
+  23 blocos livres, 2804 unidades livres, maior bloco 2032, fragmenta??o externa 28%
+
+?rvore 2-3-4 por (tamanho, endere?o) ? usada no best-fit:
+n?vel 1: [24@336|48@208]
+n?vel 2: [12@864|18@1196]  [28@784|36@624]  [96@96]
+n?vel 3: [8@528|10@1664]  [14@1332]  [20@720|21@1998|22@1504]  [26@1256]  [30@1412|33@1908|34@1104]  [38@1572|40@416]  [64@0|74@1744|76@944]  [2032@2064]
+
+?rvore 2-3-4 por endere?o ? usada na fus?o:
+n?vel 1: [@720+20]
+n?vel 2: [@336+24]  [@1104+34|@1412+30]
+n?vel 3: [@96+96]  [@528+8]  [@864+12]  [@1256+26]  [@1572+38|@1744+74]
+n?vel 4: [@0+64]  [@208+48]  [@416+40]  [@624+36]  [@784+28]  [@944+76]  [@1196+18]  [@1332+14]  [@1504+22]  [@1664+10]  [@1908+33|@1998+21|@2064+2032]
+
+Best-fit: pedidos de 30, 60 e 9 unidades
+     [por tamanho]  remover 30@1412
+     [por endere?o] remover @1412+30: troca @1412+30 pelo sucessor @1504+22; fus?o [@1504+22] + @1572+38 + [@1664+10] => [@1504+22, @1572+38, @1664+10]
+  >> alocar(30): best-fit escolheu @1412+30 => endere?o 1412
+     [por tamanho]  remover 64@0: empr?stimo do irm?o esquerdo: 36@624 sobe, 48@208 desce
+     [por endere?o] remover @0+64: empr?stimo do irm?o direito: @1104+34 sobe, @720+20 desce; fus?o [@96+96] + @336+24 + [@528+8] => [@96+96, @336+24, @528+8]; fus?o [@0+64] + @96+96 + [@208+48] => [@0+64, @96+96, @208+48]
+     [por tamanho]  inserir 4@60
+     [por endere?o] inserir @60+4
+  >> alocar(60): best-fit escolheu @0+64 => endere?o 0
+     [por tamanho]  remover 10@1664
+     [por endere?o] remover @1664+10: fus?o [@720+20] + @1104+34 + [@1504+22] => [@720+20, @1104+34, @1504+22]; fus?o [@1256+26] + @1504+22 + [@1744+74] => [@1256+26, @1504+22, @1744+74]; raiz vazia descartada: altura -1
+     [por tamanho]  inserir 1@1673
+     [por endere?o] inserir @1673+1
+  >> alocar(9): best-fit escolheu @1664+10 => endere?o 1664
+Liberando blocos vizinhos de buracos (dispara FUS?O):
+     [por tamanho]  remover 4@60
+     [por endere?o] remover @60+4
+     [por tamanho]  remover 96@96: troca 96@96 pelo antecessor 76@944
+     [por endere?o] remover @96+96
+     [por tamanho]  inserir 132@60
+     [por endere?o] inserir @60+132
+  >> liberar(64+32) funde com vizinho esquerdo @60+4 funde com vizinho direito @96+96 => livre @60+132
+     [por tamanho]  remover 48@208: troca 48@208 pelo antecessor 40@416
+     [por endere?o] remover @208+48
+     [por tamanho]  remover 24@336: troca 24@336 pelo antecessor 22@1504
+     [por endere?o] remover @336+24: fus?o [@60+132] + @336+24 + [@416+40] => [@60+132, @336+24, @416+40]
+     [por tamanho]  inserir 152@208
+     [por endere?o] inserir @208+152
+  >> liberar(256+80) funde com vizinho esquerdo @208+48 funde com vizinho direito @336+24 => livre @208+152
+     [por tamanho]  inserir 30@1412
+     [por endere?o] inserir @1412+30
+  >> liberar(1412+30) => livre @1412+30
+Pedido grande (500): s? cabe no bloco final
+     [por tamanho]  remover 2032@2064
+     [por endere?o] remover @2064+2032
+     [por tamanho]  inserir 1532@2564
+     [por endere?o] inserir @2564+1532
+  >> alocar(500): best-fit escolheu @2064+2032 => endere?o 2064
+
+Estado final por tamanho:
+n?vel 1: [22@1504|36@624]
+n?vel 2: [12@864|18@1196]  [28@784]  [40@416|76@944]
+n?vel 3: [1@1673|8@528]  [14@1332]  [20@720|21@1998]  [26@1256]  [30@1412|33@1908|34@1104]  [38@1572]  [74@1744]  [132@60|152@208|1532@2564]
+
+
+Arquivos gerados em /mnt/data/final_v2/demo/saida/alocador (PNG gerados com Graphviz)
+
+========================================================================
+  EQUIVAL?NCIA: rubro-negra lida como 2-3-4 x ?rvore 2-3-4 real
+========================================================================
+
+--- inserir 10 ---
+   2-3-4: inserir 10
+   RB:    inserido 10 (VERMELHO)
+   RB:    raiz 10 pintada de PRETO
+[P] 10
+n?vel 1: [10]
+   mesma estrutura? SIM
+
+--- inserir 20 ---
+   2-3-4: inserir 20
+   RB:    inserido 20 (VERMELHO)
+????? (V) 20
+[P] 10
+n?vel 1: [10|20]
+   mesma estrutura? SIM
+
+--- inserir 30 ---
+   2-3-4: inserir 30
+   RB:    inserido 30 (VERMELHO)
+   RB:    caso 3 (tio preto, linha reta): recolorir e rotacionar o av? 10 = n?-3 vira n?-4
+   RB:    rota??o ? ESQUERDA em 10
+????? (V) 30
+[P] 20
+????? (V) 10
+n?vel 1: [10|20|30]
+   mesma estrutura? SIM
+
+--- inserir 15 ---
+   2-3-4: inserir 15: split de [10, 20, 30] (20 sobe) => [10, 15] e [30]; nova raiz [20]: altura +1
+   RB:    inserido 15 (VERMELHO)
+   RB:    caso 1 (tio vermelho): recolora??o em torno de 20 = split de n?-4 na 2-3-4
+   RB:    raiz 20 pintada de PRETO
+????? [P] 30
+[P] 20
+?     ????? (V) 15
+????? [P] 10
+n?vel 1: [20]
+n?vel 2: [10|15]  [30]
+   mesma estrutura? SIM
+
+--- inserir 25 ---
+   2-3-4: inserir 25
+   RB:    inserido 25 (VERMELHO)
+????? [P] 30
+?     ????? (V) 25
+[P] 20
+?     ????? (V) 15
+????? [P] 10
+n?vel 1: [20]
+n?vel 2: [10|15]  [25|30]
+   mesma estrutura? SIM
+
+--- inserir 5 ---
+   2-3-4: inserir 5
+   RB:    inserido 5 (VERMELHO)
+????? [P] 30
+?     ????? (V) 25
+[P] 20
+?     ????? (V) 15
+????? [P] 10
+      ????? (V) 5
+n?vel 1: [20]
+n?vel 2: [5|10|15]  [25|30]
+   mesma estrutura? SIM
+
+--- inserir 1 ---
+   2-3-4: inserir 1: split de [5, 10, 15] (10 sobe) => [1, 5] e [15]
+   RB:    inserido 1 (VERMELHO)
+   RB:    caso 1 (tio vermelho): recolora??o em torno de 10 = split de n?-4 na 2-3-4
+????? [P] 30
+?     ????? (V) 25
+[P] 20
+?     ????? [P] 15
+????? (V) 10
+      ????? [P] 5
+            ????? (V) 1
+n?vel 1: [10|20]
+n?vel 2: [1|5]  [15]  [25|30]
+   mesma estrutura? SIM
+
+--- inserir 40 ---
+   2-3-4: inserir 40
+   RB:    inserido 40 (VERMELHO)
+      ????? (V) 40
+????? [P] 30
+?     ????? (V) 25
+[P] 20
+?     ????? [P] 15
+????? (V) 10
+      ????? [P] 5
+            ????? (V) 1
+n?vel 1: [10|20]
+n?vel 2: [1|5]  [15]  [25|30|40]
+   mesma estrutura? SIM
+
+--- inserir 50 ---
+   2-3-4: inserir 50: split de [25, 30, 40] (30 sobe) => [25] e [40, 50]
+   RB:    inserido 50 (VERMELHO)
+   RB:    caso 1 (tio vermelho): recolora??o em torno de 30 = split de n?-4 na 2-3-4
+            ????? (V) 50
+      ????? [P] 40
+????? (V) 30
+?     ????? [P] 25
+[P] 20
+?     ????? [P] 15
+????? (V) 10
+      ????? [P] 5
+            ????? (V) 1
+n?vel 1: [10|20|30]
+n?vel 2: [1|5]  [15]  [25]  [40|50]
+   mesma estrutura? SIM
+
+Arquivos gerados em /mnt/data/final_v2/demo/saida/equivalencia (PNG gerados com Graphviz)

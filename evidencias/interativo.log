@@ -1,0 +1,92 @@
+Comandos (aplicados nas DUAS ?rvores):
+  i 10 20 30   insere      r 20   remove      b 15   busca
+  a 25         insere 25 n?meros aleat?rios (1..99)
+  v            mostra      s      sair
+A cada comando, saida/interativo/atual_rb.png e atual_234.png s?o atualizados.
+>    RB: inserido 50 (VERMELHO)
+   RB: raiz 50 pintada de PRETO
+   2-3-4: inserir 50
+inserir 50: RB=true 2-3-4=true
+   RB: inserido 30 (VERMELHO)
+   2-3-4: inserir 30
+inserir 30: RB=true 2-3-4=true
+   RB: inserido 70 (VERMELHO)
+   2-3-4: inserir 70
+inserir 70: RB=true 2-3-4=true
+   RB: inserido 20 (VERMELHO)
+   RB: caso 1 (tio vermelho): recolora??o em torno de 50 = split de n?-4 na 2-3-4
+   RB: raiz 50 pintada de PRETO
+   2-3-4: inserir 20: split de [30, 50, 70] (50 sobe) => [20, 30] e [70]; nova raiz [50]: altura +1
+inserir 20: RB=true 2-3-4=true
+   RB: inserido 40 (VERMELHO)
+   2-3-4: inserir 40
+inserir 40: RB=true 2-3-4=true
+   RB: inserido 60 (VERMELHO)
+   2-3-4: inserir 60
+inserir 60: RB=true 2-3-4=true
+   RB: inserido 80 (VERMELHO)
+   2-3-4: inserir 80
+inserir 80: RB=true 2-3-4=true
+Rubro-negra (7 n?s, altura 3):
+      ????? (V) 80
+????? [P] 70
+?     ????? (V) 60
+[P] 50
+?     ????? (V) 40
+????? [P] 30
+      ????? (V) 20
+2-3-4 (7 chaves em 3 n?s, altura 2):
+n?vel 1: [50]
+n?vel 2: [20|30|40]  [60|70|80]
+>    RB: sucessor 40 ocupa o lugar de 30
+   RB: removido 30
+   2-3-4: remover 30
+remover 30: RB=true 2-3-4=true
+Rubro-negra (6 n?s, altura 3):
+      ????? (V) 80
+????? [P] 70
+?     ????? (V) 60
+[P] 50
+????? [P] 40
+      ????? (V) 20
+2-3-4 (6 chaves em 3 n?s, altura 2):
+n?vel 1: [50]
+n?vel 2: [20|40]  [60|70|80]
+> buscar 40: RB=true 2-3-4=true
+> Rubro-negra (31 n?s, altura 6):
+                        ????? (V) 98
+                  ????? [P] 95
+                  ?     ????? (V) 86
+            ????? (V) 80
+            ?     ????? [P] 79
+      ????? [P] 77
+      ?     ?     ????? [P] 74
+      ?     ?     ?     ????? (V) 73
+      ?     ????? (V) 70
+      ?           ?     ????? (V) 65
+      ?           ????? [P] 60
+      ?                 ????? (V) 57
+????? (V) 50
+?     ?           ????? [P] 45
+?     ?     ????? (V) 44
+?     ?     ?     ????? [P] 43
+?     ?     ?           ????? (V) 41
+?     ????? [P] 40
+?           ????? [P] 38
+[P] 37
+?           ????? [P] 36
+?           ?     ????? (V) 31
+?     ????? [P] 29
+?     ?     ????? [P] 28
+????? (V) 27
+      ?     ????? [P] 21
+      ????? [P] 20
+            ?     ????? [P] 18
+            ?     ?     ????? (V) 15
+            ????? (V) 12
+                  ????? [P] 9
+2-3-4 (31 chaves em 17 n?s, altura 3):
+n?vel 1: [27|37|50]
+n?vel 2: [12|20]  [29]  [40|44]  [70|77|80]
+n?vel 3: [9]  [15|18]  [21]  [28]  [31|36]  [38]  [41|43]  [45]  [57|60|65]  [73|74]  [79]  [86|95|98]
+> 

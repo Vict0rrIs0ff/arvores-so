@@ -1,0 +1,11 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="Rubro-negra após inserir 10";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=circle, style=filled, fontcolor=white, width=0.6];
+  n0 [label="10", fillcolor="#222222"];
+  nil1 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n0 -> nil1;
+  nil2 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n0 -> nil2;
+}

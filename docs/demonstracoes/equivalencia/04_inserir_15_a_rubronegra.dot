@@ -1,0 +1,23 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="Rubro-negra após inserir 15";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=circle, style=filled, fontcolor=white, width=0.6];
+  n0 [label="20", fillcolor="#222222"];
+  n1 [label="10", fillcolor="#222222"];
+  nil2 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n1 -> nil2;
+  n3 [label="15", fillcolor="#d62728"];
+  nil4 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n3 -> nil4;
+  nil5 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n3 -> nil5;
+  n1 -> n3;
+  n0 -> n1;
+  n6 [label="30", fillcolor="#222222"];
+  nil7 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n6 -> nil7;
+  nil8 [label="NIL", shape=box, fontsize=8, width=0.3, height=0.2, fillcolor="#222222"];
+  n6 -> nil8;
+  n0 -> n6;
+}

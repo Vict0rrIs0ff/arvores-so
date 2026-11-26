@@ -1,0 +1,29 @@
+digraph G {
+  labelloc="t"; fontname="Helvetica"; fontsize=16;
+  label="10. remover 24@336: troca 24@336 pelo antecessor 22@1504";
+  node [fontname="Helvetica"]; edge [arrowsize=0.6];
+  node [shape=record, style=filled, fillcolor="#dbe9f6", height=0.4];
+  b0 [label="<f0> |22@1504|<f1> |36@624|<f2>", fillcolor="#d5ecd4"];
+  b1 [label="<f0> |12@864|<f1> |18@1196|<f2>", fillcolor="#d5ecd4"];
+  b2 [label="<f0> |1@1673|<f1> |8@528|<f2>", fillcolor="#d5ecd4"];
+  b1:f0 -> b2;
+  b3 [label="<f0> |14@1332|<f1>", fillcolor="#dbe9f6"];
+  b1:f1 -> b3;
+  b4 [label="<f0> |20@720|<f1> |21@1998|<f2>", fillcolor="#d5ecd4"];
+  b1:f2 -> b4;
+  b0:f0 -> b1;
+  b5 [label="<f0> |28@784|<f1>", fillcolor="#dbe9f6"];
+  b6 [label="<f0> |26@1256|<f1>", fillcolor="#dbe9f6"];
+  b5:f0 -> b6;
+  b7 [label="<f0> |33@1908|<f1> |34@1104|<f2>", fillcolor="#d5ecd4"];
+  b5:f1 -> b7;
+  b0:f1 -> b5;
+  b8 [label="<f0> |40@416|<f1> |76@944|<f2>", fillcolor="#d5ecd4"];
+  b9 [label="<f0> |38@1572|<f1>", fillcolor="#dbe9f6"];
+  b8:f0 -> b9;
+  b10 [label="<f0> |74@1744|<f1>", fillcolor="#dbe9f6"];
+  b8:f1 -> b10;
+  b11 [label="<f0> |132@60|<f1> |2032@2064|<f2>", fillcolor="#d5ecd4"];
+  b8:f2 -> b11;
+  b0:f2 -> b8;
+}
